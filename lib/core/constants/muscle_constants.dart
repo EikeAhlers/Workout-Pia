@@ -1,0 +1,46 @@
+
+class MuscleConstants {
+  static const Map<String, String> muscleNamesGerman = {
+    'chest_major': 'Großer Brustmuskel',
+    'chest_minor': 'Kleiner Brustmuskel',
+    'lat_dorsi': 'Breiter Rückenmuskel',
+    'trapezius': 'Kapuzenmuskel',
+    'rhomboids': 'Rautenmuskeln',
+    'deltoids': 'Schultermuskeln',
+    'front_delt': 'Vorderer Deltamuskel',
+    'middle_delt': 'Mittlerer Deltamuskel',
+    'rear_delt': 'Hinterer Deltamuskel',
+    'biceps': 'Bizeps',
+    'triceps': 'Trizeps',
+    'forearms': 'Unterarmmuskeln',
+    'quadriceps': 'Oberschenkelvorderseite',
+    'hamstrings': 'Oberschenkelrückseite',
+    'glutes': 'Gesäßmuskel',
+    'calves': 'Wadenmuskeln',
+    'abs': 'Bauchmuskeln',
+    'obliques': 'Seitliche Bauchmuskeln',
+    'lower_back': 'Unterer Rücken',
+  };
+
+  static const Map<String, Duration> muscleRecoveryTimes = {
+    'chest_major': Duration(hours: 48),
+    'lat_dorsi': Duration(hours: 52),
+    'quadriceps': Duration(hours: 72),
+    'hamstrings': Duration(hours: 72),
+    'deltoids': Duration(hours: 48),
+    'biceps': Duration(hours: 36),
+    'triceps': Duration(hours: 36),
+    'abs': Duration(hours: 24),
+    'calves': Duration(hours: 48),
+    'glutes': Duration(hours: 72),
+    'chest_minor': Duration(hours: 48),
+    'trapezius': Duration(hours: 60),
+    'rhomboids': Duration(hours: 48),
+    'front_delt': Duration(hours: 48),
+    'middle_delt': Duration(hours: 48),
+    'rear_delt': Duration(hours: 48),
+    'forearms': Duration(hours: 24),
+    'obliques': Duration(hours: 24),
+    'lower_back': Duration(hours: 48),
+  };
+}

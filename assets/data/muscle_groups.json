@@ -1,0 +1,301 @@
+{
+  "muscleGroups": [
+    {
+      "id": "upper_body",
+      "parentId": null,
+      "name": "Oberkörper",
+      "displayRegionId": "upper",
+      "category": 0,
+      "capA": 8.0,
+      "capC": 12.0
+    },
+    {
+      "id": "chest",
+      "parentId": "upper_body",
+      "name": "Brust",
+      "displayRegionId": "chest_region",
+      "category": 0,
+      "capA": 6.0,
+      "capC": 10.0
+    },
+    {
+      "id": "chest_upper",
+      "parentId": "chest",
+      "name": "Obere Brust",
+      "displayRegionId": "chest_upper_region",
+      "category": 0,
+      "capA": 5.0,
+      "capC": 8.0
+    },
+    {
+      "id": "chest_lower",
+      "parentId": "chest",
+      "name": "Untere Brust",
+      "displayRegionId": "chest_lower_region",
+      "category": 0,
+      "capA": 5.0,
+      "capC": 8.0
+    },
+    {
+      "id": "shoulders",
+      "parentId": "upper_body",
+      "name": "Schultern",
+      "displayRegionId": "shoulders_region",
+      "category": 0,
+      "capA": 5.0,
+      "capC": 8.0
+    },
+    {
+      "id": "delts_anterior",
+      "parentId": "shoulders",
+      "name": "Vordere Schulter",
+      "displayRegionId": "front_delts_region",
+      "category": 0,
+      "capA": 4.0,
+      "capC": 6.0
+    },
+    {
+      "id": "delts_lateral",
+      "parentId": "shoulders",
+      "name": "Seitliche Schulter",
+      "displayRegionId": "side_delts_region",
+      "category": 0,
+      "capA": 4.0,
+      "capC": 6.0
+    },
+    {
+      "id": "delts_posterior",
+      "parentId": "shoulders",
+      "name": "Hintere Schulter",
+      "displayRegionId": "rear_delts_region",
+      "category": 0,
+      "capA": 4.0,
+      "capC": 6.0
+    },
+    {
+      "id": "back",
+      "parentId": "upper_body",
+      "name": "Rücken",
+      "displayRegionId": "back_region",
+      "category": 0,
+      "capA": 7.0,
+      "capC": 11.0
+    },
+    {
+      "id": "lats",
+      "parentId": "back",
+      "name": "Latissimus",
+      "displayRegionId": "lats_region",
+      "category": 0,
+      "capA": 6.0,
+      "capC": 9.0
+    },
+    {
+      "id": "mid_traps",
+      "parentId": "back",
+      "name": "Mittlerer Trapezius",
+      "displayRegionId": "mid_traps_region",
+      "category": 0,
+      "capA": 5.0,
+      "capC": 7.0
+    },
+    {
+      "id": "lower_traps",
+      "parentId": "back",
+      "name": "Unterer Trapezius",
+      "displayRegionId": "lower_traps_region",
+      "category": 0,
+      "capA": 5.0,
+      "capC": 7.0
+    },
+    {
+      "id": "rhomboids",
+      "parentId": "back",
+      "name": "Rhomboiden",
+      "displayRegionId": "rhomboids_region",
+      "category": 0,
+      "capA": 4.0,
+      "capC": 6.0
+    },
+    {
+      "id": "erectors",
+      "parentId": "back",
+      "name": "Rückenstrecker",
+      "displayRegionId": "erectors_region",
+      "category": 0,
+      "capA": 6.0,
+      "capC": 9.0
+    },
+    {
+      "id": "arms",
+      "parentId": "upper_body",
+      "name": "Arme",
+      "displayRegionId": "arms_region",
+      "category": 0,
+      "capA": 5.0,
+      "capC": 8.0
+    },
+    {
+      "id": "biceps",
+      "parentId": "arms",
+      "name": "Bizeps",
+      "displayRegionId": "biceps_region",
+      "category": 0,
+      "capA": 4.0,
+      "capC": 6.0
+    },
+    {
+      "id": "triceps",
+      "parentId": "arms",
+      "name": "Trizeps",
+      "displayRegionId": "triceps_region",
+      "category": 0,
+      "capA": 5.0,
+      "capC": 7.0
+    },
+    {
+      "id": "triceps_long",
+      "parentId": "triceps",
+      "name": "Langer Trizepskopf",
+      "displayRegionId": "triceps_long_region",
+      "category": 0,
+      "capA": 4.0,
+      "capC": 6.0
+    },
+    {
+      "id": "triceps_lateral",
+      "parentId": "triceps",
+      "name": "Äußerer Trizepskopf",
+      "displayRegionId": "triceps_lateral_region",
+      "category": 0,
+      "capA": 4.0,
+      "capC": 6.0
+    },
+    {
+      "id": "forearms",
+      "parentId": "arms",
+      "name": "Unterarme",
+      "displayRegionId": "forearms_region",
+      "category": 0,
+      "capA": 3.0,
+      "capC": 5.0
+    },
+    {
+      "id": "core",
+      "parentId": null,
+      "name": "Rumpf",
+      "displayRegionId": "core",
+      "category": 1,
+      "capA": 6.0,
+      "capC": 10.0
+    },
+    {
+      "id": "abs",
+      "parentId": "core",
+      "name": "Bauchmuskeln",
+      "displayRegionId": "abs_region",
+      "category": 1,
+      "capA": 5.0,
+      "capC": 8.0
+    },
+    {
+      "id": "abs_upper",
+      "parentId": "abs",
+      "name": "Obere Bauchmuskeln",
+      "displayRegionId": "abs_upper_region",
+      "category": 1,
+      "capA": 4.0,
+      "capC": 6.0
+    },
+    {
+      "id": "abs_lower",
+      "parentId": "abs",
+      "name": "Untere Bauchmuskeln",
+      "displayRegionId": "abs_lower_region",
+      "category": 1,
+      "capA": 4.0,
+      "capC": 6.0
+    },
+    {
+      "id": "obliques",
+      "parentId": "core",
+      "name": "Seitliche Bauchmuskeln",
+      "displayRegionId": "obliques_region",
+      "category": 1,
+      "capA": 4.0,
+      "capC": 6.0
+    },
+    {
+      "id": "deep_core",
+      "parentId": "core",
+      "name": "Tiefe Rumpfmuskulatur",
+      "displayRegionId": "deep_core_region",
+      "category": 1,
+      "capA": 5.0,
+      "capC": 8.0
+    },
+    {
+      "id": "lower_body",
+      "parentId": null,
+      "name": "Unterkörper",
+      "displayRegionId": "lower",
+      "category": 2,
+      "capA": 8.0,
+      "capC": 12.0
+    },
+    {
+      "id": "glutes",
+      "parentId": "lower_body",
+      "name": "Gesäßmuskeln",
+      "displayRegionId": "glutes_region",
+      "category": 2,
+      "capA": 7.0,
+      "capC": 10.0
+    },
+    {
+      "id": "quads",
+      "parentId": "lower_body",
+      "name": "Oberschenkelvorderseite",
+      "displayRegionId": "quads_region",
+      "category": 2,
+      "capA": 7.0,
+      "capC": 10.0
+    },
+    {
+      "id": "hamstrings",
+      "parentId": "lower_body",
+      "name": "Oberschenkelrückseite",
+      "displayRegionId": "hamstrings_region",
+      "category": 2,
+      "capA": 6.0,
+      "capC": 9.0
+    },
+    {
+      "id": "calves",
+      "parentId": "lower_body",
+      "name": "Waden",
+      "displayRegionId": "calves_region",
+      "category": 2,
+      "capA": 4.0,
+      "capC": 6.0
+    },
+    {
+      "id": "hip_flexors",
+      "parentId": "lower_body",
+      "name": "Hüftbeuger",
+      "displayRegionId": "hip_flexors_region",
+      "category": 2,
+      "capA": 4.0,
+      "capC": 6.0
+    },
+    {
+      "id": "adductors",
+      "parentId": "lower_body",
+      "name": "Adduktoren",
+      "displayRegionId": "adductors_region",
+      "category": 2,
+      "capA": 5.0,
+      "capC": 7.0
+    }
+  ]
+}

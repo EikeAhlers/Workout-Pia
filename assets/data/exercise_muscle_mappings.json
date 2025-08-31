@@ -1,0 +1,273 @@
+{
+  "exerciseMappings": [
+    {
+      "exerciseId": "jumping_jacks",
+      "muscleWeights": {
+        "delts_lateral": 0.6,
+        "delts_anterior": 0.4,
+        "calves": 0.5,
+        "quads": 0.3,
+        "glutes": 0.3,
+        "abs_upper": 0.2,
+        "abs_lower": 0.2,
+        "deep_core": 0.2
+      },
+      "baseUnit": 0.03,
+      "mode": 1,
+      "movementPatterns": [7],
+      "equipment": 0,
+      "difficulty": 1
+    },
+    {
+      "exerciseId": "push_ups",
+      "muscleWeights": {
+        "chest_upper": 0.8,
+        "chest_lower": 0.9,
+        "delts_anterior": 0.5,
+        "triceps_long": 0.7,
+        "triceps_lateral": 0.6,
+        "abs_upper": 0.3,
+        "deep_core": 0.3
+      },
+      "baseUnit": 0.8,
+      "mode": 0,
+      "movementPatterns": [0],
+      "equipment": 0,
+      "difficulty": 2
+    },
+    {
+      "exerciseId": "squats",
+      "muscleWeights": {
+        "quads": 0.8,
+        "glutes": 0.7,
+        "hamstrings": 0.4,
+        "calves": 0.3,
+        "adductors": 0.3,
+        "abs_lower": 0.2,
+        "deep_core": 0.3,
+        "erectors": 0.3
+      },
+      "baseUnit": 0.6,
+      "mode": 0,
+      "movementPatterns": [2],
+      "equipment": 0,
+      "difficulty": 2
+    },
+    {
+      "exerciseId": "plank",
+      "muscleWeights": {
+        "deep_core": 0.9,
+        "abs_upper": 0.6,
+        "abs_lower": 0.7,
+        "obliques": 0.5,
+        "delts_anterior": 0.3,
+        "glutes": 0.2,
+        "erectors": 0.3
+      },
+      "baseUnit": 0.05,
+      "mode": 1,
+      "movementPatterns": [6],
+      "equipment": 0,
+      "difficulty": 2
+    },
+    {
+      "exerciseId": "lunges",
+      "muscleWeights": {
+        "quads": 0.8,
+        "glutes": 0.7,
+        "hamstrings": 0.5,
+        "calves": 0.3,
+        "adductors": 0.4,
+        "deep_core": 0.4,
+        "erectors": 0.2,
+        "hip_flexors": 0.4
+      },
+      "baseUnit": 0.7,
+      "mode": 0,
+      "movementPatterns": [4],
+      "equipment": 0,
+      "difficulty": 2
+    },
+    {
+      "exerciseId": "mountain_climbers",
+      "muscleWeights": {
+        "abs": 0.7,
+        "hip_flexors": 0.6,
+        "delts_anterior": 0.4,
+        "triceps": 0.3,
+        "quads": 0.3
+      },
+      "baseUnit": 0.04,
+      "mode": 1,
+      "movementPatterns": [7, 6],
+      "equipment": 0,
+      "difficulty": 3
+    },
+    {
+      "exerciseId": "burpees",
+      "muscleWeights": {
+        "chest": 0.7,
+        "quads": 0.8,
+        "glutes": 0.6,
+        "delts_anterior": 0.5,
+        "triceps": 0.6,
+        "abs": 0.5,
+        "hamstrings": 0.4
+      },
+      "baseUnit": 1.2,
+      "mode": 0,
+      "movementPatterns": [0, 2, 7],
+      "equipment": 0,
+      "difficulty": 3
+    },
+    {
+      "exerciseId": "high_knees",
+      "muscleWeights": {
+        "hip_flexors": 0.8,
+        "quads": 0.6,
+        "calves": 0.7,
+        "abs": 0.4,
+        "glutes": 0.3
+      },
+      "baseUnit": 0.03,
+      "mode": 1,
+      "movementPatterns": [7],
+      "equipment": 0,
+      "difficulty": 2
+    },
+    {
+      "exerciseId": "sit_ups",
+      "muscleWeights": {
+        "abs_upper": 0.9,
+        "abs_lower": 0.6,
+        "hip_flexors": 0.4
+      },
+      "baseUnit": 0.5,
+      "mode": 0,
+      "movementPatterns": [6],
+      "equipment": 0,
+      "difficulty": 2
+    },
+    {
+      "exerciseId": "wall_sit",
+      "muscleWeights": {
+        "quads": 0.9,
+        "glutes": 0.7,
+        "calves": 0.4,
+        "deep_core": 0.3
+      },
+      "baseUnit": 0.06,
+      "mode": 1,
+      "movementPatterns": [6],
+      "equipment": 1,
+      "difficulty": 2
+    },
+    {
+      "exerciseId": "tricep_dips",
+      "muscleWeights": {
+        "triceps": 0.9,
+        "delts_anterior": 0.5,
+        "chest_lower": 0.4
+      },
+      "baseUnit": 0.8,
+      "mode": 0,
+      "movementPatterns": [0],
+      "equipment": 1,
+      "difficulty": 3
+    },
+    {
+      "exerciseId": "step_ups",
+      "muscleWeights": {
+        "quads": 0.8,
+        "glutes": 0.7,
+        "hamstrings": 0.4,
+        "calves": 0.5,
+        "deep_core": 0.3
+      },
+      "baseUnit": 0.6,
+      "mode": 0,
+      "movementPatterns": [4],
+      "equipment": 1,
+      "difficulty": 2
+    },
+    {
+      "exerciseId": "leg_raises",
+      "muscleWeights": {
+        "abs_lower": 0.9,
+        "hip_flexors": 0.7,
+        "abs_upper": 0.3
+      },
+      "baseUnit": 0.6,
+      "mode": 0,
+      "movementPatterns": [6],
+      "equipment": 0,
+      "difficulty": 2
+    },
+    {
+      "exerciseId": "russian_twists",
+      "muscleWeights": {
+        "obliques": 0.9,
+        "abs": 0.6,
+        "deep_core": 0.4
+      },
+      "baseUnit": 0.4,
+      "mode": 0,
+      "movementPatterns": [5],
+      "equipment": 0,
+      "difficulty": 2
+    },
+    {
+      "exerciseId": "glute_bridges",
+      "muscleWeights": {
+        "glutes": 0.9,
+        "hamstrings": 0.6,
+        "erectors": 0.4,
+        "deep_core": 0.3
+      },
+      "baseUnit": 0.5,
+      "mode": 0,
+      "movementPatterns": [3],
+      "equipment": 0,
+      "difficulty": 1
+    },
+    {
+      "exerciseId": "calf_raises",
+      "muscleWeights": {
+        "calves": 0.9
+      },
+      "baseUnit": 0.3,
+      "mode": 0,
+      "movementPatterns": [6],
+      "equipment": 0,
+      "difficulty": 1
+    },
+    {
+      "exerciseId": "side_planks",
+      "muscleWeights": {
+        "obliques": 0.9,
+        "deep_core": 0.7,
+        "delts_lateral": 0.3,
+        "glutes": 0.3
+      },
+      "baseUnit": 0.06,
+      "mode": 1,
+      "movementPatterns": [6],
+      "equipment": 0,
+      "difficulty": 3
+    },
+    {
+      "exerciseId": "pike_push_ups",
+      "muscleWeights": {
+        "delts_anterior": 0.8,
+        "delts_lateral": 0.6,
+        "triceps": 0.5,
+        "chest_upper": 0.4
+      },
+      "baseUnit": 1.0,
+      "mode": 0,
+      "movementPatterns": [0],
+      "equipment": 0,
+      "difficulty": 3
+    }
+  ]
+}
